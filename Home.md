@@ -19,8 +19,8 @@ The list of hardware needed to build TobyJnr is:
 * Raspberry Pi SenseHAT
 * Raspberry Pi Camera
 * USB Mini Microphone dongle
-* USB Bluetooth 4 dongle (Yes, the built in bluetooth is not reliable so will be disabled if using a bluetooth speaker)
-* Bluetooth speaker (I have tested with a betron BPS-60 and an EasyAcc Mini portable Bluetooth 4.0 speaker, but others should also work).  You can a USB speaker or sound card instead of Bluetooth, so long as it doesn't require the audio signal from the 3.5mm socket - there is a wiki page looking at Sound options for the Raspberry Pi and TobyJnr
+* Bluetooth speaker or USB sound card and speaker (I have tested with a betron BPS-60 and an EasyAcc Mini portable Bluetooth 4.0 speaker, but others should also work).  Instead of a Bluetooth speaker you can a USB speaker or sound card, so long as it doesn't require the audio signal from the 3.5mm socket - there is a wiki page looking at Sound options for the Raspberry Pi and TobyJnr in more detail.
+* USB Bluetooth 4.x dongle if using a Bluetooth speaker(Yes, you do need this as the built in bluetooth is not reliable so will be disabled if using a bluetooth speaker)
 * Connecting wires (Male <-> Female and Female <-> Female)
 * A body for your bot which can be laser cut or 3D printed (see [here for details]( https://ibmtjbot.github.io))
 

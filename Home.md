@@ -34,16 +34,16 @@ Wire the TobyJnr according to the above diagram (LED and Servo match instruction
 * LED : +'ve : pin 1; -'ve : pin 6; DataIn : pin 12
 * Servo : +'ve : pin 2; -'ve : pin 14; Data : pin 26
 * SenseHAT : connect pins with same pin on Pi : 3, 4, 5, 16, 17, 18, 19, 20, 21, 22, 23, 24, 27, 28
-There is additional information about wiring the components on the pages dealing with GPIO and the SenseHAT
+There is additional information about wiring the components on the pages dealing with [GPIO](GPIO) and the [SenseHAT](SenseHAT)
 
 ## Setting up the Raspberry Pi
-It is now time to setup up the Raspberry Pi.  If you are familiar with the Pi then you can do the steps outlined below.  If you are new to the Pi, then there is a more detailed set of instructions here.
+It is now time to setup up the Raspberry Pi.  If you are familiar with the Pi then you can do the steps outlined below.  If you are new to the Pi, then there is a more [detailed set of instructions here](Raspberry-Pi-Initial-setup).
 * Flash an SD with the latest version of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
 * Boot the pi and connect your it to the local WiFi - it is possible to use Ethernet if preferred.  Ethernet socket of Raspberry Pi is accessible when installed in TobyJnr.
 * run **sudo raspi-config** to change password, set a hostname for the Pi, set the localisation options to match your language, location and WiFi location and enable SSH, VNC and I2C interfacing options.  You also want to set the VNC resolution in the advanced options to 1024x768 or larger.  Reboot the pi after setting the options.
 
 ### Update and additional packages needed
-Raspbian contains most of the software needed to run TobyJnr, but there are a few additional packages needed.  It is also advisable to make sure you are running the latest available versions of all software, so run the following commands - again, if you need additional assistance please see the more detailed instructions.  
+Raspbian contains most of the software needed to run TobyJnr, but there are a few additional packages needed.  It is also advisable to make sure you are running the latest available versions of all software, so run the following commands - again, if you need additional assistance please see the [more detailed instructions](Raspberry-Pi-Initial-setup).  
 
 Run the following commands in a terminal window, logged onto the Raspberry Pi as standard user pi:
 * **sudo rpi-update**

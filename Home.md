@@ -1,10 +1,12 @@
 # Welcome to the TobyJnr wiki!
 
-[[images/TobyJnr.png|TobyJnr]]
+[[images/TobyJnr.png|TobyJnr]]  
 TobyJnr is an evolution of TJBot.  It is driven entirely by Node-RED running on the Raspberry Pi inside TobyJnr and also has an optional SenseHAT.  The SenseHAT allows TobyJnr to be controlled via the joystick on the SenseHAT.  It also provides environment and motion sensors and an 8x8 LED panel for feedback to the user.
 
 ## What's in a name? 
-**TJ Bot** => Bot reversed and now shares T - **Tob J** => add Node-RED (NR) - **Tob Jnr** => add a y -> **TobyJnr**
+**TJ Bot** => Bot reversed and now shares T **Tob J**  
+add Node-RED (NR) - **Tob Jnr**  
+add a y -> **TobyJnr**
 
 ## Assembling your bot
 This wiki will walk you through the steps needed to build and configure the hardware and software needed to implement your own TobyJnr.

@@ -6,6 +6,7 @@ TobyJnr is an evolution of TJBot.  It is driven entirely by Node-RED running on 
 ## What's in a name? 
 **TJ Bot** => Bot reversed and now shares T - **Tob J** => add Node-RED (NR) - **Tob Jnr** => add a y -> **TobyJnr**
 
+## Assembling your bot
 This wiki will walk you through the steps needed to build and configure the hardware and software needed to implement your own TobyJnr.
 
 ### Hardware Required
@@ -19,12 +20,13 @@ The list of hardware needed to build TobyJnr is:
 * USB Bluetooth 4 dongle (Yes, the built in bluetooth is not reliable so will be disabled if using a bluetooth speaker)
 * Bluetooth speaker (I have tested with a betron BPS-60 and an EasyAcc Mini portable Bluetooth 4.0 speaker, but others should also work).  You can a USB speaker or sound card instead of Bluetooth, so long as it doesn't require the audio signal from the 3.5mm socket - there is a wiki page looking at Sound options for the Raspberry Pi and TobyJnr
 * Connecting wires (Male <-> Female and Female <-> Female)
-* A body for your bot which can be lazer cut or 3D printed (see [here for details]( https://ibmtjbot.github.io))
+* A body for your bot which can be laser cut or 3D printed (see [here for details]( https://ibmtjbot.github.io))
 
 ### Building TobyJnr
 Follow the instructions in the above link to get the parts needed to build and assemble the body.  If you want to mount a SenseHAT to the front of your bot you will also need a hole at the top of the front face of the head 52mm X 6mm to allow the connector to pass through the head and a couple of M3 bolts with washers and nuts to hold it in place.
 
 ### Wiring TobjJnr
+_You may want to defer this step until the basic setup of the Raspberry Pi is complete, as it can be easier to access the additional connectors of the Pi before it is installed in TobyJnr._
 [[images/wiring.png|Wiring TobyJnr]]
 Wire the TobyJnr according to the above diagram (LED and Servo match instructions for TJBot).  The connections for the 3 components are also listed below, showing which Raspberry Pi pin number on the 40 pin connector for each connection:
 * LED : +'ve : pin 1; -'ve : pin 6; DataIn : pin 12
@@ -32,3 +34,8 @@ Wire the TobyJnr according to the above diagram (LED and Servo match instruction
 * SenseHAT : connect pins with same pin on Pi : 3, 4, 5, 16, 17, 18, 19, 20, 21, 22, 23, 24, 27, 28
 There is additional information about wiring the components on the pages dealing with GPIO and the SenseHAT
 
+## Setting up the Raspberry Pi
+It is now time to setup up the Raspberry Pi.  If you are familiar with the Pi then you can do the steps outlined below.  If you are new to the Pi, then there is a more detailed set of instructions here.
+* Flash an SD with the latest version of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
+* Boot the pi and connect your it to the local WiFi - it is possible to use Ethernet if preferred.  Ethernet socket of Raspberry Pi is accessible when installed in TobyJnr.
+* run **sudo raspi-config** to change password, set a hostname for the Pi, set the localisation options to match your language, location and WiFi location and enable SSH, VNC and I2C interfacing options.  You also want to set the VNC resolution in the advanced options to 1024x768 or larger.  Reboot the pi after setting the options.

@@ -1,4 +1,4 @@
-# Welcome to the tobyjnr wiki!
+# Welcome to the TobyJnr wiki!
 
 [[images/TobyJnr.png|TobyJnr]]
 TobyJnr is an evolution of TJBot.  It is driven entirely by Node-RED running on the Raspberry Pi inside TobyJnr and also has an optional SenseHAT.  The SenseHAT allows TobyJnr to be controlled via the joystick on the SenseHAT.  It also provides environment and motion sensors and an 8x8 LED panel for feedback to the user.
@@ -39,3 +39,30 @@ It is now time to setup up the Raspberry Pi.  If you are familiar with the Pi th
 * Flash an SD with the latest version of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
 * Boot the pi and connect your it to the local WiFi - it is possible to use Ethernet if preferred.  Ethernet socket of Raspberry Pi is accessible when installed in TobyJnr.
 * run **sudo raspi-config** to change password, set a hostname for the Pi, set the localisation options to match your language, location and WiFi location and enable SSH, VNC and I2C interfacing options.  You also want to set the VNC resolution in the advanced options to 1024x768 or larger.  Reboot the pi after setting the options.
+
+### Update and additional packages needed
+Raspbian contains most of the software needed to run TobyJnr, but there are a few additional packages needed.  It is also advisable to make sure you are running the latest available versions of all software, so run the following commands - again, if you need additional assistance please see the more detailed instructions.  
+
+Run the following commands in a terminal window, logged onto the Raspberry Pi as standard user pi:
+* **sudo rpi-update**
+* **sudo reboot -n**  
+the raspberry pi will reboot, so you will need to reconnect once the pi has booted
+* **sudo apt-get update sudo apt-get upgrade -y **
+* **sudo apt-get autoremove -y**
+* **sudo apt-get install -y libasound2-dev netatalk**
+* **update-nodejs-and-nodered**  
+answer y to confirm the instruction to update Node.js and Node-RED
+* **sudo systemctl enable nodered.service**
+* **sudo systemctl start nodered.service**
+* **mkdir /home/pi/audio**
+* **curl https://get.pimoroni.com/unicornhat | bash**  
+select to continue (y), but don`'t need a full install (N) and don't let it configure sound (N), select to reboot.
+* **cd ~/.node-red**
+* **npm install node-red-contrib-speakerpi node-red-contrib-micropi node-red-node-pi-neopixel**
+* **npm install node-red-node-watson node-red-dashboard node-red-contrib-camerapi**
+* **npm install node-red-node-base64 node-red-node-weather-underground**
+* **sudo nano /etc/rc.local**  
+add the following to the end of /etc/rc.local, but before the exit 0 line :  
+**/usr/bin/pigpiod -l**  
+then exit the editor (Ctrl x)  
+* **sudo reboot**

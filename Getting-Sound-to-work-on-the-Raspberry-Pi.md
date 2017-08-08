@@ -1,0 +1,2 @@
+## Background
+Sound can be a little challenging on the Raspberry Pi when also connecting certain hardware.  The Raspberry Pi has no dedicated sound hardware, but uses the 2 available PWM (Pulse Width Modulation) channels to generate an audio signal for the 3.5mm audio output socket.  However, if one of the PWM channels is needed to drive other attached hardware, then there is a conflict and the audio output will usually no longer work.  TobyJnr needs a PWM channel to drive the RGB LED (see [here](GPIO))

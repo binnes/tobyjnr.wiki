@@ -22,4 +22,4 @@ so in a terminal window on linux or MacOS the command is:
 you should then be promoted for the password, which is raspberry.
 
 When you have command line access to your pi you need to enter the command:  
-`raspi-config`  
+`sudo raspi-config`  

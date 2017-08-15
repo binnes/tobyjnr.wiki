@@ -1,4 +1,4 @@
-The Raspberry Pi initial setup requires you to create populate the micro SD card with the raspbian operating system and then on the first boot you need to configure the Raspberry Pi networking to meet your requirements.  There are many different paths to get the the required end result.
+The Raspberry Pi initial setup requires you to create populate the micro SD card with the raspbian operating system and then on the first boot you need to configure the Raspberry Pi networking to meet your requirements.  There are many different paths to get to the required end result depending on how you want to initially access the Pi and your local network environment.  
 
 ## Flashing the SD Card
 There are 2 options for flashing the SD card.  

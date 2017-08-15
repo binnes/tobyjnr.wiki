@@ -21,5 +21,5 @@ so in a terminal window on linux or MacOS the command is:
 `ssh pi@raspberrypi.local`  
 you should then be promoted for the password, which is raspberry.
 
-When you have command line access to your pi you need to enter the command:
+When you have command line access to your pi you need to enter the command:  
 `raspi-config`  

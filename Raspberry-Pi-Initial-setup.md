@@ -1,1 +1,13 @@
-Raspberry Pi Initial setup
+The Raspberry Pi initial setup requires you to create populate the micro SD card with the raspbian operating system and then on the first boot you need to configure the Raspberry Pi networking to meet your requirements.  There are many different paths to get the the required end result.
+
+## Flashing the SD Card
+There are 2 options for flashing the SD card.  
+### NOOBS
+One is using a boot environment called NOOBs (New Out Of the Box Software), which walks you through the options to setup the micro SD card.  However, using NOOBS requires you to be working directly on the Pi, with it connected to a TV or monitor with an HDMI cable and have a USB keyboard and mouse attached.  The process is described [here](https://www.raspberrypi.org/learning/software-guide/quickstart/).  You should select to install Raspbian when offered the list of available operating systems.  Once Raspbian boots you are ready to configure the networking and then performing the necessary updates, described below.
+
+### Raspbian
+The other option is to directly flash Raspbian onto the micro-SD card, using a flashing application such as [Etcher](https://etcher.io).  Instructions for installing Raspbian to the micro-SD card can be found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md).  Installing Raspbian to the micro-SD card can enable you to access the Raspberry Pi without needing a monitor, keyboard and mouse to be attached to the Pi.  Details can be found in [this video](https://developer.ibm.com/tv/setting-up-your-raspberry-pi-without-a-keyboard-mouse-or-monitor/).  
+
+I find that a direct Ethernet cable connection between my laptop and the Raspberry Pi is the most reliable option.  _Note, Microsoft Windows users will need to install [additional software](https://support.apple.com/kb/dl999?locale=en_GB) to enable local name resolution between Windows and Raspbian._    
+
+The setup process requires you to be able to access the graphical user interface of the Raspberry Pi, so if you are not using an HDMI connected TV or monitor, then you should install a VNC application on your laptop to remotely access the graphical user interface of the Raspberry Pi.  Details of VNC access can be found [here](https://www.raspberrypi.org/documentation/remote-access/vnc/README.md).   

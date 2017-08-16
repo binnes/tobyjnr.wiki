@@ -12,7 +12,7 @@ I find that a direct Ethernet cable connection between my laptop and the Raspber
 
 The setup process requires you to be able to access the graphical user interface of the Raspberry Pi, so if you are not using an HDMI connected TV or monitor, then you should install a VNC application on your laptop to remotely access the graphical user interface of the Raspberry Pi.  Details of VNC access can be found [here](https://www.raspberrypi.org/documentation/remote-access/vnc/README.md).   
 
-### First boot and system setup
+## First boot and system setup
 When you first boot your pi you need to do some initial configuration.  To do this you need to access a command line.  
 
 If working directly on the Pi with keyboard, mouse and monitor there is a GUI version of the configuration application available from the menu:  
@@ -50,3 +50,11 @@ In the configuration tool you need to:
 After the updates have been made you can quite the configuration tool and select to reboot the raspberry pi.
 
 When you reconnect to the pi the hostname will be what you set in the configuration tool followed by `.local` and the password for the pi user will be what you set on the configuration tool.  You should now be able to connect using VNC to get remote access to the graphical user interface.
+
+
+## WiFi connectivity
+Unless you are going to use a wired Ethernet connection you will need to configure the Raspberry Pi to use WiFi.  You can configure a wifi connection from the command line, instructions can be found [here](https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md), but it is easier to use the graphical user interface.  If not working directly on the pi then you will need to access the desktop remotely using VNC.
+
+Simply click the WiFi icon at the top of the screen:  
+[[images/wifi.png|WiFi]]  
+then select your network and provide the security information to connect to the network.

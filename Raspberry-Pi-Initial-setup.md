@@ -57,4 +57,6 @@ Unless you are going to use a wired Ethernet connection you will need to configu
 
 Simply click the WiFi icon at the top of the screen:  
 [[images/wifi.png|WiFi]]  
-then select your network and provide the security information to connect to the network.
+then select your network and provide the security information to connect to the network.  
+
+Once your Raspberry Pi is online you are ready to update [Updating-the-Raspberry-Pi-software-and-installing-additional-packages](update the preinstalled software)

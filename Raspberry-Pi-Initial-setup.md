@@ -37,8 +37,8 @@ then you should see the config utility:
 Use the arrow keys to move between menu items and the tab key to jump between sections in the interface. The enter key selects the currently highlighted option.  
 
 In the configuration tool you need to:
-- Change the password for the standard user pi.  The default is Raspberry, but you should change this to prevent unauthorised access to your raspberry pi.
-- Change the hostname, if needed.  The default is raspberrypi and you should change it if you are likely to run your pi on a network containing other Raspberry pis.
+- Change the password for the standard user pi.  The default is `raspberry`, but you should change this to prevent unauthorised access to your raspberry pi.
+- Change the hostname, if needed.  The default is `raspberrypi` and you should change it if you are likely to run your pi on a network containing other Raspberry pis.
 - Set the location details for timezone, locale, WiFi region and keyboard layout
 - Set the VNC resolution, I advise this to be set to 1280x720 or higher.
 - Enhable the following interfaces: Camera, SSH, VNC,  I2C  

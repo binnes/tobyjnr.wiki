@@ -13,8 +13,14 @@ I find that a direct Ethernet cable connection between my laptop and the Raspber
 The setup process requires you to be able to access the graphical user interface of the Raspberry Pi, so if you are not using an HDMI connected TV or monitor, then you should install a VNC application on your laptop to remotely access the graphical user interface of the Raspberry Pi.  Details of VNC access can be found [here](https://www.raspberrypi.org/documentation/remote-access/vnc/README.md).   
 
 ### First boot and system setup
-When you first boot your pi you need to do some initial configuration.  To do this you need to access a command line.  If working directly on the Pi with keyboard, mouse and monitor there is a GUI version of the configuration application available from the menu:  
+When you first boot your pi you need to do some initial configuration.  To do this you need to access a command line.  
+
+If working directly on the Pi with keyboard, mouse and monitor there is a GUI version of the configuration application available from the menu:  
 [[images/gui_sc_1.png|Raspberry Pi Configuration]]  
+Selecting the link will open up the configuration tool:  
+[[images/gui_sc_2.png|Raspberry Pi Configuration]]  
+
+
 If accessing remotely you need to establish a connection to the pi using ssh.  On Windows you can use an application, such as putty.  On Linux and MacOS you can use the terminal application and the ssh command.  You need to connect using the following details:  
 * Host : raspberrypi.local  
 * Name : pi  
@@ -27,3 +33,20 @@ When you have command line access to your pi you need to enter the command:
 `sudo raspi-config`  
 then you should see the config utility:  
 [[images/cl_sc_1.png|Raspberry Pi Software Configuration Tool]]  
+
+Use the arrow keys to move between menu items and the tab key to jump between sections in the interface. The enter key selects the currently highlighted option.  
+
+In the configuration tool you need to:
+- Change the password for the standard user pi.  The default is Raspberry, but you should change this to prevent unauthorised access to your raspberry pi.
+- Change the hostname, if needed.  The default is raspberrypi and you should change it if you are likely to run your pi on a network containing other Raspberry pis.
+- Set the location details for timezone, locale, WiFi region and keyboard layout
+- Set the VNC resolution, I advise this to be set to 1280x720 or higher.
+- Enhable the following interfaces: Camera, SSH, VNC,  I2C  
+
+[[images/cl_sc_2.png|Raspberry Pi Software Configuration Tool]]  
+[[images/cl_sc_3.png|Raspberry Pi Software Configuration Tool]]  
+[[images/cl_sc_4.png|Raspberry Pi Software Configuration Tool]]  
+
+After the updates have been made you can quite the configuration tool and select to reboot the raspberry pi.
+
+When you reconnect to the pi the hostname will be what you set in the configuration tool followed by `.local` and the password for the pi user will be what you set on the configuration tool.  You should now be able to connect using VNC to get remote access to the graphical user interface.

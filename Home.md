@@ -46,10 +46,8 @@ It is now time to setup up the Raspberry Pi.  If you are familiar with the Pi th
 Raspbian contains most of the software needed to run TobyJnr, but there are a few additional packages needed.  It is also advisable to make sure you are running the latest available versions of all software, so run the following commands - again, if you need additional assistance please see the [more detailed instructions](Raspberry-Pi-Initial-setup).  
 
 Run the following commands in a terminal window, logged onto the Raspberry Pi as standard user pi:
-* **sudo rpi-update**
-* **sudo reboot -n**  
-the raspberry pi will reboot, so you will need to reconnect once the pi has booted
-* **sudo apt-get update sudo apt-get upgrade -y **
+* **sudo apt-get update** 
+* ** sudo apt-get upgrade -y **
 * **sudo apt-get autoremove -y**
 * **sudo apt-get install -y libasound2-dev netatalk**
 * **update-nodejs-and-nodered**  

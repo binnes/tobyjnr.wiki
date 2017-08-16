@@ -59,4 +59,4 @@ Simply click the WiFi icon at the top of the screen:
 [[images/wifi.png|WiFi]]  
 then select your network and provide the security information to connect to the network.  
 
-Once your Raspberry Pi is online you are ready to update [update the preinstalled software](Updating-the-Raspberry-Pi-software-and-installing-additional-packages)
+Once your Raspberry Pi is online you are ready to [update the preinstalled software](Updating-the-Raspberry-Pi-software-and-installing-additional-packages)

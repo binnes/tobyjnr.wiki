@@ -23,12 +23,12 @@ The `apt-get autoremove` command will remove any old packages or packages that a
 
 Sometimes the version of software available in the package manager catalog may not be the latest version available, so you may want to remove the packed managed by the package manager and install the latest versions.  Note, that when you install packages manually that package manager will no longer be managing the package and updating it, you will need to do this.  
 
-The version of Node.js runtime managed by the Raspbian package is quite old and TobyJnr needs a newer version so the script `update-nodejs-and-nodered` will remove the standard package version of Node.js and download and install the latest version.  It will also ensure the latest available version of Node-RED is installed on your raspberry Pi.  You can run this command at any time to ensure you have the very latest version of Node-RED.  
+The version of Node.js runtime managed by the Raspbian package is quite old and TobyJnr needs a newer version, so the script `update-nodejs-and-nodered` will remove the standard package version of Node.js and download and install the latest version.  It will also ensure the latest available version of Node-RED is installed on your raspberry Pi.  You can run this command at any time to ensure you have the very latest version of Node-RED.  
 
 On Linux it is possible to get certain applications, or services, to automatically start when the system starts.  The `sudo systemctl enable nodered.service` command is configuring the system to run Node-RED when the system starts.  Other commands that you may find useful:  
-* sudo systemctl disable nodered.service - Stop Node-RED starting at boot (does not stop Node-RED if already running, but at next boot it will not be started automatically)  
-* sudo systemctl start nodered.service - Start Node-RED if not already running  
-* sudo systemctl stop nodered.service - Stop Node-RED if running  
-* sudo systemctl restart nodered.service - Stop then start Node-RED  
+* `sudo systemctl disable nodered.service` - Stop Node-RED starting at boot _(does not stop Node-RED if already running, but at next boot it will not be started automatically)_  
+* `sudo systemctl start nodered.service` - Start Node-RED if not already running  
+* `sudo systemctl stop nodered.service` - Stop Node-RED if running  
+* `sudo systemctl restart nodered.service` - Stop then start Node-RED  
 
-The reboot command will restart the raspberry pi.  
+The `reboot` command will restart the raspberry pi.  

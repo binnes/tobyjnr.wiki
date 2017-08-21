@@ -41,7 +41,7 @@ There is additional information about wiring the components on the pages dealing
 
 ## Setting up the Raspberry Pi
 It is now time to setup up the Raspberry Pi.  If you are familiar with the Pi then you can do the steps outlined below.  If you are new to the Pi, then there is a more [detailed set of instructions here](Raspberry-Pi-Initial-setup).
-* Flash an SD with the latest version of [Raspbian](https://www.raspberrypi.org/downloads/raspbian/)
+* Flash an SD with the latest version of [Raspbian](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) - Note: there are a few issues with the new Stretch version of Raspbian, so stick with Jessie for now.
 * Boot the pi and connect your it to the local WiFi - it is possible to use Ethernet if preferred.  Ethernet socket of Raspberry Pi is accessible when installed in TobyJnr.
 * run **sudo raspi-config** to change password, set a hostname for the Pi, set the localisation options to match your language, location and WiFi location and enable SSH, VNC and I2C interfacing options.  You also want to set the VNC resolution in the advanced options to 1024x768 or larger.  Reboot the pi after setting the options.
 

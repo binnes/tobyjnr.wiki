@@ -12,10 +12,10 @@ The other option is to directly flash Raspbian onto the micro-SD card, using a f
 
 If installing Raspbian without a keyboard, mouse and monitor you need to create a file on the SD file after flashing it.  You need to create an empty file in the root of the boot partition called ssh.  This will automatically enable remote access via SSH, without this file SSH is disabled by default, so you will not be able to access to raspberry pi remotely.  Once Etcher has flashed the SD card it will automatically be disconnected, so you need to remove and reinsert the SD card and ensure it is mounted on your computer.
 
-To create the file open a terminal or command window and change the the directory where the boot partition of the SD card is located, then enter the command:
-macOS : *touch ssh*  
-linux : *touch ssh*  
-windows : *type NUL >> ssh*  
+To create the file open a terminal or command window and change the the directory where the boot partition of the SD card is located, then enter the command:  
+macOS : **touch ssh**  
+linux : **touch ssh**  
+windows : **type NUL >> ssh**  
 
 
 
@@ -30,7 +30,7 @@ If you are not able to connect via an Ethernet cable it is possible to get your 
     `psk="YOUR_PASSWORD"`  
     `key_mgmt=WPA-PSK`  
 `}`  
-replacing *YOUR_SSID* and *YOUR_PASSWORD* with the appropriate details for the WiFi network the Pi should connect to.  If the network is open, without a password, then omit the *psk=* line and set *key_mgmt=NONE*.
+replacing **YOUR_SSID** and **YOUR_PASSWORD** with the appropriate details for the WiFi network the Pi should connect to.  If the network is open, without a password, then omit the **psk=** line and set **key_mgmt=NONE**.
 
 You can now eject the SD card and insert it into the Pi and connect power to the Pi.    
 

@@ -7,5 +7,5 @@
 - [Raspberry Pi update](Updating-the-Raspberry-Pi-software-and-installing-additional-packages)
 - [NodeRED setup](Node-RED)
 - [TobyJnr Wiring](wiring)
-- [Audio setup](audio)
+- [Audio setup](Getting-Sound-to-work-on-the-Raspberry-Pi)
 - [GPIO](gpio)

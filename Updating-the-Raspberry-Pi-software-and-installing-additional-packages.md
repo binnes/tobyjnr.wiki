@@ -18,8 +18,6 @@ On many Linux systems there is a package manager that looks after software, incl
 
 The `apt-get updrade` command compares all the installed packages with the local cache of available packages and will download and update all packages, where a newer version exists.  The `-y` flag tells the command to proceed with the update automatically, otherwise the command will output a list of changes and ask you to confirm you want to make the changes
 
-The `apt-get autoremove` command will remove any old packages or packages that are no longer needed.
-
 Sometimes the version of software available in the package manager catalog may not be the latest version available, so you may want to remove the packed managed by the package manager and install the latest versions.  Note, that when you install packages manually that package manager will no longer be managing the package and updating it, you will need to do this.  
 
 The version of Node.js runtime managed by the Raspbian package is quite old and TobyJnr needs a newer version, so the script `update-nodejs-and-nodered` will remove the standard package version of Node.js and download and install the latest version.  It will also ensure the latest available version of Node-RED is installed on your raspberry Pi.  You can run this command at any time to ensure you have the very latest version of Node-RED.  

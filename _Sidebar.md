@@ -6,6 +6,6 @@
 - [Raspberry Pi setup](Raspberry-Pi-Initial-setup)
 - [Raspberry Pi update](Updating-the-Raspberry-Pi-software-and-installing-additional-packages)
 - [NodeRED setup](Node-RED)
-- [TobyJnr Wiring](wiring)
+- [TobyJnr Wiring](Connecting-the-hardware-components)
 - [Audio setup](Getting-Sound-to-work-on-the-Raspberry-Pi)
 - [GPIO](gpio)

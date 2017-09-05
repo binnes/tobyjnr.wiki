@@ -4,5 +4,5 @@
 
 ### Setup
 - [Raspberry Pi setup](Raspberry-Pi-Initial-setup)
-- [Raspberry Pi update[(update)
+- [Raspberry Pi update](Updating-the-Raspberry-Pi-software-and-installing-additional-packages)
 - [NodeRED setup](nodeRED)

@@ -1,6 +1,6 @@
 The Raspberry Pi initial setup requires you to create populate the micro SD card with the raspbian operating system and then on the first boot you need to configure the Raspberry Pi networking to meet your requirements.  There are many different paths to get to the required end result depending on how you want to initially access the Pi and your local network environment.  
 
-There is a new version of Raspbian, called stretch, recently released, but there are still a few glitches with some of the hardware driving libraries, so stick to the latest [Raspbian](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) or the version of [NOOBS containing Jessie](https://downloads.raspberrypi.org/NOOBS/images/NOOBS-2017-07-05/NOOBS_v2_4_2.zip) for now.
+There is a new version of Raspbian, called stretch, which you need to use.  All instructions on this wiki will assume Raspbian Stretch is being used.  The image is available from [here](https://www.raspberrypi.org/downloads/raspbian/)
 
 ## Flashing the SD Card
 There are 2 options for flashing the SD card.  

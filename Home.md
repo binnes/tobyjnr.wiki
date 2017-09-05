@@ -41,7 +41,7 @@ There is additional information about wiring the components on the pages dealing
 
 ## Setting up the Raspberry Pi
 It is now time to setup up the Raspberry Pi.  If you are familiar with the Pi then you can do the steps outlined below.  If you are new to the Pi, then there is a more [detailed set of instructions here](Raspberry-Pi-Initial-setup).
-* Flash an SD with the latest version of [Raspbian](https://downloads.raspberrypi.org/raspbian/images/raspbian-2017-07-05/2017-07-05-raspbian-jessie.zip) - Note: there are a few issues with the new Stretch version of Raspbian, so stick with Jessie for now.
+* Flash an SD with the latest version of [Stretch](https://www.raspberrypi.org/downloads/raspbian/) - Select the version with Desktop.
 * Boot the pi and connect your it to the local WiFi - it is possible to use Ethernet if preferred.  Ethernet socket of Raspberry Pi is accessible when installed in TobyJnr.
 * run **sudo raspi-config** to change password, set a hostname for the Pi, set the localisation options to match your language, location and WiFi location and enable SSH, VNC and I2C interfacing options.  You also want to set the VNC resolution in the advanced options to 1024x768 or larger.  Reboot the pi after setting the options.
 
@@ -51,7 +51,6 @@ Raspbian contains most of the software needed to run TobyJnr, but there are a fe
 Run the following commands in a terminal window, logged onto the Raspberry Pi as standard user pi:
 * **sudo apt-get update** 
 * ** sudo apt-get upgrade -y **
-* **sudo apt-get autoremove -y**
 * **sudo apt-get install -y libasound2-dev netatalk**
 * **update-nodejs-and-nodered**  
 answer y to confirm the instruction to update Node.js and Node-RED

@@ -6,7 +6,6 @@ To update the installed software you need command line access to the Raspberry P
  
 `sudo apt-get update`  
 `sudo apt-get upgrade -y`  
-`sudo apt-get autoremove -y`
 `update-nodejs-and-nodered`  
 `sudo systemctl enable nodered.service`    
 `sudo reboot`  

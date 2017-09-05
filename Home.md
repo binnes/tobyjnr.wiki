@@ -4,8 +4,7 @@
 TobyJnr is an evolution of TJBot.  It is driven entirely by Node-RED running on the Raspberry Pi inside TobyJnr and also has an optional SenseHAT.  The SenseHAT allows TobyJnr to be controlled via the joystick on the SenseHAT.  It also provides environment and motion sensors and an 8x8 LED panel for feedback to the user.
 
 There will be a series of videos to take you through all the steps [here](https://developer.ibm.com/tv/hands-on-iot/), the introduction video is linked below:  
-[![TobyJnr](https://img.youtube.com/vi/zVdEkXbniFk/0.jpg)](https://www.youtube.com/watch?v=zVdEkXbniFk).  
-<a href="https://www.youtube.com/watch?v=zVdEkXbniFk" target="_blank">TobyJnr</a>
+[![TobyJnr](https://img.youtube.com/vi/zVdEkXbniFk/0.jpg)](https://www.youtube.com/watch?v=zVdEkXbniFk)  
 
 ## What's in a name? 
 **TJ Bot** => Bot reversed and now shares T **Tob J**  

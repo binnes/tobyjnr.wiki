@@ -10,7 +10,29 @@ One is using a boot environment called NOOBs (New Out Of the Box Software), whic
 ### Raspbian
 The other option is to directly flash Raspbian onto the micro-SD card, using a flashing application such as [Etcher](https://etcher.io).  Instructions for installing Raspbian to the micro-SD card can be found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md), but be sure to install the full version with Desktop, not the lite version.  Installing Raspbian to the micro-SD card can enable you to access the Raspberry Pi without needing a monitor, keyboard and mouse to be attached to the Pi.  Details can be found in [this video](https://developer.ibm.com/tv/setting-up-your-raspberry-pi-without-a-keyboard-mouse-or-monitor/).  
 
-I find that a direct Ethernet cable connection between my laptop and the Raspberry Pi is the most reliable option.  _Note, Microsoft Windows users will need to install [additional software](https://support.apple.com/kb/dl999?locale=en_GB) to enable local name resolution between Windows and Raspbian.  A terminal application is also needed on Windows, such as [putty](http://www.putty.org)._    
+If installing Raspbian without a keyboard, mouse and monitor you need to create a file on the SD file after flashing it.  You need to create an empty file in the root of the boot partition called ssh.  This will automatically enable remote access via SSH, without this file SSH is disabled by default, so you will not be able to access to raspberry pi remotely.  Once Etcher has flashed the SD card it will automatically be disconnected, so you need to remove and reinsert the SD card and ensure it is mounted on your computer.
+
+To create the file open a terminal or command window and change the the directory where the boot partition of the SD card is located, then enter the command:
+macOS : *touch ssh*  
+linux : *touch ssh*  
+windows : *type NUL >> ssh*  
+
+
+
+I find that a direct Ethernet cable connection between my laptop and the Raspberry Pi is the most reliable option.  _Note, Microsoft Windows users will need to install [additional software](https://support.apple.com/kb/dl999?locale=en_GB) to enable local name resolution between Windows and Raspbian.  A terminal application is also needed on Windows, such as [putty](http://www.putty.org)._  
+
+If you are not able to connect via an Ethernet cable it is possible to get your Raspberry Pi to automatically connect to a WiFi network, so long as the WiFi network doesn't require you to launch a browser to be able to authenticate to the network.  To enable your Raspberry Pi to automatically connect to a WiFi network you need to create an additional file in the root of the boot partition of the SD card (same place as the ssh file).  The file needs to be called *wpa_supplicant.conf* and should contain the following:  
+`ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`  
+`update_config=1`  
+  
+`network={`  
+    `ssid="YOUR_SSID"`  
+    `psk="YOUR_PASSWORD"`  
+    `key_mgmt=WPA-PSK`  
+`}`  
+replacing *YOUR_SSID* and *YOUR_PASSWORD* with the appropriate details for the WiFi network the Pi should connect to.  If the network is open, without a password, then omit the *psk=* line and set *key_mgmt=NONE*.
+
+You can now eject the SD card and insert it into the Pi and connect power to the Pi.    
 
 The setup process requires you to be able to access the graphical user interface of the Raspberry Pi, so if you are not using an HDMI connected TV or monitor, then you should install a VNC application on your laptop to remotely access the graphical user interface of the Raspberry Pi.  Details of VNC access can be found [here](https://www.raspberrypi.org/documentation/remote-access/vnc/README.md).   
 

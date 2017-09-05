@@ -5,4 +5,7 @@
 ### Setup
 - [Raspberry Pi setup](Raspberry-Pi-Initial-setup)
 - [Raspberry Pi update](Updating-the-Raspberry-Pi-software-and-installing-additional-packages)
-- [NodeRED setup](nodeRED)
+- [NodeRED setup](Node-RED)
+- [TobyJnr Wiring](wiring)
+- [Audio setup](audio)
+- [GPIO](gpio)

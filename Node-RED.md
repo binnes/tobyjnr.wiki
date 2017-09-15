@@ -2,14 +2,26 @@
 
 Node-RED is a graphical development environment which enables rapid application development.  Node-RED runs on Node.JS, so is available on the Raspberry Pi, it can run on local laptops or on the cloud.  Node-RED has an extensive library of 'nodes' available that add functionality, such as controlling hardware attached to the Raspberry Pi.  Before Node-RED can control TobyJnr some additional nodes and packages need to be installed.
 
-`sudo apt-get install -y libasound2-dev`  
+Before installing any new nodes you need to install an additional package to add the developer content for libasound library.  This is needed so the Node.js library can access the C library.  Enter the following command to install the package:  
+
+`sudo apt-get install -y libasound2-dev`
+
+Next install the libraries needed to drive the RGB pixels.  This is not available as a Raspbian package, so the following command will download the content from github and then automatically install it:  
+  
 `curl https://get.pimoroni.com/unicornhat | bash`  
+
+Now we can install the required nodes.  Enter the following commands to install the needed nodes.  The videos following will explain what the nodes are and how to use them, so simply enter the commands and let the installs run through:  
+
 `cd ~/.node-red`  
 `npm install node-red-contrib-speakerpi node-red-contrib-micropi node-red-node-pi-neopixel`  
 `npm install node-red-node-watson node-red-dashboard node-red-contrib-camerapi`  
 `npm install node-red-node-base64 node-red-node-weather-underground`  
 `npm install node-red-node-pi-gpiod`  
-`sudo nano /etc/rc.local`  
-	/usr/bin/pigpiod -l  
-`sudo reboot -n`  
 
+The last change needed is to ensure a service is started to allow the GPIO node to work.  Edit file */etc/rc.local* and then add the line */usr/bin/pigpiod -l* to the end of the file, but before the last line, *exit 0* :  
+`sudo nano /etc/rc.local`  
+then add line:  
+	*/usr/bin/pigpiod -l*  
+
+To make all the changes live reboot the pi:  
+`sudo reboot -n`  

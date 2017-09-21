@@ -21,4 +21,16 @@ Connect the following pins to the corresponding pin on the pi (pin 3 <-> pin 3):
 
 
 ## Servo 
-Servo 
+Servos can come with a range of wire colours, but as a rule of thumb the darkest colour (black or brown) is the ground.  The centre cable (red) is +'ve and the lightest colour (yellow, white or orange) is the data cable.  You should check the data sheet for your servo to ensure you correctly identify the wires.  The servo I use uses brown as the Ground, red as the positive and orange for data.
+
+## LED  
+The Neopixel RGB LED has 4 connectors.  if you should notice that there is a flat side to the edge of the LED, it should be opposite side of the pixel as the shortest cable.  If you lay the LED on a surface with the flat side down, then top to bottom the connectors are:  
+- Data In (shortest pin)  
+- +'ve voltage
+- Ground (longest pin)   
+- Data Out (closest to flat side of LED.  This pin is not used in TobyJnr)  
+
+## SenseHAT
+The SenseHAT usually sits directly on top of the Raspberry Pi, so when making the connections the pin on the SenseHAT needs to go to the corresponding pin on the Raspberry Pi (as if the SenseHAT was directly connected to the Raspberry Pi 40 pin connector).  
+
+Pins nearest the edge of the Raspberry Pi board and the SenseHAT are even number pins and pins furthest away from the edge of the board are even numbers.  With the Raspberry Pi help with the connector on the right and the USB ports at the bottom of the Raspberry Pi board then the PIN numbers descend, so top pins are 1 and 2 and the lowest pins are 39 and 40.  

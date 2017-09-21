@@ -22,7 +22,7 @@ Connect the following pins to the corresponding pin on the pi (pin 3 <-> pin 3):
 
 ## Servo 
 _Typically need 3 connecting cables with M/F ends, verify that your servo has a female connector._  
-Servos can come with a range of wire colours, but as a rule of thumb the darkest colour (black or brown) is the ground.  The centre cable (red) is +'ve and the lightest colour (yellow, white or orange) is the data cable.  You should check the data sheet for your servo to ensure you correctly identify the wires.  The servo I use uses brown as the Ground, red as the positive and orange for data.
+Servos can come with a range of wire colours, but as a rule of thumb the darkest colour (black or brown) is the ground.  The centre cable (red) is +'ve and the lightest colour (yellow, white or orange) is the data cable.  You should check the data sheet for your servo to ensure you correctly identify the wires.  The servo I use has brown as the Ground, red as the positive and orange for data.
 
 ## LED  
 _If using the Neopixel diffused LED then you will need 3 connecting cables F/F ends._  

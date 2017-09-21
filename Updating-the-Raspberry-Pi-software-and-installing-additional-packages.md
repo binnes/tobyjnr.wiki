@@ -29,3 +29,5 @@ On Linux it is possible to get certain applications, or services, to automatical
 * `sudo systemctl restart nodered.service` - Stop then start Node-RED  
 
 The `reboot` command will restart the raspberry pi.  
+
+Now you are ready to [Setup Node-RED](Node-RED)

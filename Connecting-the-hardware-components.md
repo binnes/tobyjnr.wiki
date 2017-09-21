@@ -21,9 +21,11 @@ Connect the following pins to the corresponding pin on the pi (pin 3 <-> pin 3):
 
 
 ## Servo 
+Typically need 3 connecting cables with M/F ends, verify that your servo has a female connector.  
 Servos can come with a range of wire colours, but as a rule of thumb the darkest colour (black or brown) is the ground.  The centre cable (red) is +'ve and the lightest colour (yellow, white or orange) is the data cable.  You should check the data sheet for your servo to ensure you correctly identify the wires.  The servo I use uses brown as the Ground, red as the positive and orange for data.
 
 ## LED  
+If using the Neopixel diffused LED then you will need 3 connecting cables F/F ends.  
 The Neopixel RGB LED has 4 connectors.  if you should notice that there is a flat side to the edge of the LED, it should be opposite side of the pixel as the shortest cable.  If you lay the LED on a surface with the flat side down, then top to bottom the connectors are:  
 - Data In (shortest pin)  
 - +'ve voltage
@@ -31,6 +33,9 @@ The Neopixel RGB LED has 4 connectors.  if you should notice that there is a fla
 - Data Out (closest to flat side of LED.  This pin is not used in TobyJnr)  
 
 ## SenseHAT
+You will need 14 connector cables with M/F ends. (if need to extend then use M/F cables to create longer connecting  cables)  
 The SenseHAT usually sits directly on top of the Raspberry Pi, so when making the connections the pin on the SenseHAT needs to go to the corresponding pin on the Raspberry Pi (as if the SenseHAT was directly connected to the Raspberry Pi 40 pin connector).  
 
 Pins nearest the edge of the Raspberry Pi board and the SenseHAT are even number pins and pins furthest away from the edge of the board are even numbers.  With the Raspberry Pi help with the connector on the right and the USB ports at the bottom of the Raspberry Pi board then the PIN numbers descend, so top pins are 1 and 2 and the lowest pins are 39 and 40.  
+
+When wiring the SenseHAT remember the connector will need to pass through the hole in the head, so if making the connections before fixing the SenseHAT to the head then the connecting cables need to pass through the hole in the head.  Ensure the connecting cables are long enough, if not you can extend the connecting cables by joining them together.

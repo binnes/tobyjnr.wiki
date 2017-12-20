@@ -4,7 +4,7 @@ Sound can be a little challenging on the Raspberry Pi when also connecting certa
 TobyJnr needs a PWM channel to drive the RGB LED (see [here](GPIO)), so cannot provide audio via the 3.5mm audio output socket.  
 
 There are 2 options for sound with TobyJnr:   
-* Bluetooth audio  
+* [Bluetooth audio](Getting-Sound-to-work-on-the-Raspberry-Pi#bluetooth-audio-output)  
 * USB connected sound card  
 **Note:** some speakers use  a USB connection for sound, but still require the audio signal via the 3.5mm audio output - these speakers will not work.  The USB connected audio hardware you choose needs to support the audio signal via the USB cable.  
 

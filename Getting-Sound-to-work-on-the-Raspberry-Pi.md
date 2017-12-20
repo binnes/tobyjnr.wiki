@@ -17,11 +17,22 @@ There are many Bluetooth speakers on the market that use a Bluetooth connection 
 
 Turn on your speaker and make sure it is discoverable and not connected to any other device you have.  Then click the Bluetooth icon in the top toolbar of the Raspberry Pi graphical user interface (I connect via VNC).
 [[images/bt_addDevice.png|Add Device]]  
-Select to Add Device... then select the speaker from the list of found devices then press pair.  After a short while your speaker should be paired with the Raspberry Pi.  You now need to select the speaker as the output device.  Right click the speaker icon in the top toolbar and you should see your Bluetooth speaker as an option.  Select the Bluetooth speaker.  The speaker should then be connected and you should hear any connection tone your speaker makes.  The speaker is not connected to your Raspberry Pi and is the default output sound device.  You should now be able to play audio from the browser, select a favourite radio station or YouTube clip to test audio output is working.  
+Select to Add Device... then select the speaker from the list of found devices then press pair.  [[images/bt_pairDevice.png|Pair Device]]  
+
+After a short while your speaker should be paired with the Raspberry Pi.  You now need to select the speaker as the output device.  Right click the speaker icon in the top toolbar and you should see your Bluetooth speaker as an option.  Select the Bluetooth speaker.  [[images/audio_SelectBTdevice.png|Select speaker]] 
+ 
+The speaker should then be connected and you should hear any connection tone your speaker makes.  The speaker is now connected to your Raspberry Pi and is the default output sound device.  You should now be able to play audio from the browser, select a favourite radio station or YouTube clip to test audio output is working.  
 
 **Note:** When you power on your TobyJnr you should make sure that the speaker is powered on an is waiting for a connection before powering on TobyJnr, as this should ensure that speaker automatically connects and will be the default audio out device so you won't need to manually connect to the speaker.
 
-Now the audio out is working just a few settings to check for the audio input, using the USB microphone.  Right-click the speaker icon in the top toolbar and select USB Device Settings... Press the Select Controls... button and ensure that the Microphone and Auto Gain Control are both selected.  Then in the Capture setting ensure the Microphone is enabled and the volume control is set to high.  Then move to the Switches tab and ensure that Auto Gain Control is selected.  Then select OK to close the settings dialog.  You should now have audio working.  
+Now the audio out is working just a few settings to check for the audio input, using the USB microphone.  Right-click the speaker icon in the top toolbar and select USB Device Settings... [[images/audio_USBSettings.png|USB Device Settings]]
+
+Press the Select Controls... button and ensure that the Microphone and Auto Gain Control are both selected.  [[images/audio_controls.png|Select controls]]  
+
+Then in the Capture setting ensure the Microphone is enabled and the volume control is set to high.  [[images/audio_micControl.png|Mic control]]  
+
+Then move to the Switches tab and ensure that Auto Gain Control is selected  [[images/audio_MicGain.png|Gain control]]  
+Then select OK to close the settings dialog.  You should now have audio working.  
 
 
 ### USB Audio Output  

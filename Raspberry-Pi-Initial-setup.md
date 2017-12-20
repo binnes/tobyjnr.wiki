@@ -75,7 +75,7 @@ In the configuration tool you need to:
 
 After the updates have been made you can quite the configuration tool and select to reboot the raspberry pi.
 
-When you reconnect to the pi the hostname will be what you set in the configuration tool followed by `.local` and the password for the pi user will be what you set on the configuration tool.  You should now be able to connect using VNC to get remote access to the graphical user interface.
+When you reconnect to the pi the hostname will be what you set in the configuration tool followed by `.local` and the password for the pi user will be what you set on the configuration tool.  You should now be able to connect using [VNC](https://www.raspberrypi.org/documentation/remote-access/vnc/) to get remote access to the graphical user interface.
 
 
 ## WiFi connectivity

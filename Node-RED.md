@@ -25,3 +25,5 @@ then add line:
 
 To make all the changes live reboot the pi:  
 `sudo reboot -n`  
+
+Now Node-RED is setup it is time to [connect the hardware](Connecting-the-hardware-components).  

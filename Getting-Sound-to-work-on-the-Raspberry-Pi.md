@@ -3,17 +3,23 @@ Sound can be a little challenging on the Raspberry Pi when also connecting certa
 
 TobyJnr needs a PWM channel to drive the RGB LED (see [here](GPIO)), so cannot provide audio via the 3.5mm audio output socket.  
 
-There are 2 options for sound with TobyJnr - Bluetooth audio and USB connected sound card.  Note some speakers use  a USB connection for sound, but still require the audio signal via the 3.5mm audio output - these speakers will not work.  The USB connected audio hardware you choose needs to support the audio signal via the USB cable.  
-
-**Note:** The Bluetooth audio software and configuration in Raspbian changed when Raspbian Stretch was released, so the instructions here will not work with earlier versions of Raspbian, such as Raspbian Jessie.  
+There are 2 options for sound with TobyJnr:   
+* Bluetooth audio  
+* USB connected sound card  
+**Note:** some speakers use  a USB connection for sound, but still require the audio signal via the 3.5mm audio output - these speakers will not work.  The USB connected audio hardware you choose needs to support the audio signal via the USB cable.  
 
 These instructions assume you are using a USB microphone connected to TobyJnr.  
 
 ### Bluetooth Audio Output  
-There are many Bluetooth speakers on the market that use a Bluetooth connection for the audio signal.  The easiest way to connect a Bluetooth speaker is to use the user interface controls to pair the speaker then configure the sound to use the speaker.  
+**Note:** The Bluetooth audio software and configuration in Raspbian changed when Raspbian Stretch was released, so the instructions here will not work with earlier versions of Raspbian, such as Raspbian Jessie.  
+
+There are many Bluetooth speakers on the market that use a Bluetooth connection for the audio signal.  The easiest way to connect a Bluetooth speaker is to use the Raspberry Pi Graphical User Interface (GUI) to pair the speaker then configure the sound to use the speaker (I usually use a VNC connection to access the GUI).  
 
 Turn on your speaker and make sure it is discoverable and not connected to any other device you have.  Then click the Bluetooth icon in the top toolbar of the Raspberry Pi graphical user interface (I connect via VNC).
 <image> 
 Select to Add Device... then select the speaker from the list of found devices then press pair.  After a short while your speaker should be paired with the Raspberry Pi.  You now need to select the speaker as the output device.  Right click the speaker icon in the top toolbar and you should see your Bluetooth speaker as an option.  Select the Bluetooth speaker.  The speaker should then be connected and you should hear any connection tone your speaker makes.  The speaker is not connected to your Raspberry Pi and is the default output sound device.  You should now be able to play audio from the browser, select a favourite radio station or YouTube clip to test audio output is working.  
 
 **Note:** When you power on your TobyJnr you should make sure that the speaker is powered on an is waiting for a connection before powering on TobyJnr, as this should ensure that speaker automatically connects and will be the default audio out device so you won't need to manually connect to the speaker.
+
+Now the audio out is working just a few settings to check for the audio input, using the USB microphone.  Right-click the speaker icon in the top toolbar and select USB Device Settings... Press the Select Controls... button and ensure that the Microphone and Auto Gain Control are both selected.  Then in the Capture setting ensure the Microphone is enabled and the volume control is set to high.  Then move to the Switches tab and ensure that Auto Gain Control is selected.  Then select OK to close the settings dialog.  You should now have audio working.  
+

@@ -39,3 +39,5 @@ The SenseHAT usually sits directly on top of the Raspberry Pi, so when making th
 Pins nearest the edge of the Raspberry Pi board and the SenseHAT are even number pins and pins furthest away from the edge of the board are even numbers.  With the Raspberry Pi help with the connector on the right and the USB ports at the bottom of the Raspberry Pi board then the PIN numbers descend, so top pins are 1 and 2 and the lowest pins are 39 and 40.  
 
 When wiring the SenseHAT remember the connector will need to pass through the hole in the head, so if making the connections before fixing the SenseHAT to the head then the connecting cables need to pass through the hole in the head.  Ensure the connecting cables are long enough, if not you can extend the connecting cables by joining them together.
+
+Now you have TobyJnr built and all the hardware is connected, it is time to [setup the audio](Getting-Sound-to-work-on-the-Raspberry-Pi).  

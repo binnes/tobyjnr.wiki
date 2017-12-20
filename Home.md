@@ -29,6 +29,8 @@ The list of hardware needed to build TobyJnr is:
 ### Building TobyJnr
 Follow the instructions in the above link to get the parts needed to build and assemble the body.  If you want to mount a SenseHAT to the front of your bot you will also need a hole at the top of the front face of the head 53mm X 6mm to allow the connector to pass through the head and a couple of M3 bolts with washers and nuts to hold it in place.
 
+The rest of this page covers the setup required to get TobyJnr up and running, but they assume you are familiar with the Raspberry Pi, Node-RED and hardware.  There is a more detailed [set of instructions](Raspberry-Pi-Initial-setup) (accessible from the side menu), which take you through all the steps and provides a little background information, where needed.
+
 ### Wiring TobjJnr
 _You may want to defer this step until the basic setup of the Raspberry Pi is complete, as it can be easier to access the additional connectors of the Pi before it is installed in TobyJnr._
 [[images/wiring.png|Wiring TobyJnr]]

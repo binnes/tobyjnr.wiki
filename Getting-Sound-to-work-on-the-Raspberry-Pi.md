@@ -16,7 +16,7 @@ These instructions assume you are using a USB microphone connected to TobyJnr.
 There are many Bluetooth speakers on the market that use a Bluetooth connection for the audio signal.  The easiest way to connect a Bluetooth speaker is to use the Raspberry Pi Graphical User Interface (GUI) to pair the speaker then configure the sound to use the speaker (I usually use a VNC connection to access the GUI).  
 
 Turn on your speaker and make sure it is discoverable and not connected to any other device you have.  Then click the Bluetooth icon in the top toolbar of the Raspberry Pi graphical user interface (I connect via VNC).
-<image> 
+[[images/bt_addDevice.png|Add Device]]  
 Select to Add Device... then select the speaker from the list of found devices then press pair.  After a short while your speaker should be paired with the Raspberry Pi.  You now need to select the speaker as the output device.  Right click the speaker icon in the top toolbar and you should see your Bluetooth speaker as an option.  Select the Bluetooth speaker.  The speaker should then be connected and you should hear any connection tone your speaker makes.  The speaker is not connected to your Raspberry Pi and is the default output sound device.  You should now be able to play audio from the browser, select a favourite radio station or YouTube clip to test audio output is working.  
 
 **Note:** When you power on your TobyJnr you should make sure that the speaker is powered on an is waiting for a connection before powering on TobyJnr, as this should ensure that speaker automatically connects and will be the default audio out device so you won't need to manually connect to the speaker.

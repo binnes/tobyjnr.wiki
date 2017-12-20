@@ -23,3 +23,6 @@ Select to Add Device... then select the speaker from the list of found devices t
 
 Now the audio out is working just a few settings to check for the audio input, using the USB microphone.  Right-click the speaker icon in the top toolbar and select USB Device Settings... Press the Select Controls... button and ensure that the Microphone and Auto Gain Control are both selected.  Then in the Capture setting ensure the Microphone is enabled and the volume control is set to high.  Then move to the Switches tab and ensure that Auto Gain Control is selected.  Then select OK to close the settings dialog.  You should now have audio working.  
 
+
+### USB Audio Output  
+Configuring USB audio is a little more tricky than Bluetooth.  

@@ -1,4 +1,6 @@
-GPIO (General Purpose Input and Output) allows you to control if the pins of the 40 pin header are high or low (on or off).  Some ping have a specific purpose, such as being 5V, 3.3V or GND, whilst others can have multiple functions, such as UART, I2C and SPI, which are different communication technologies the allow the raspberry pi to communicate with other components or systems.  
+There is no configuration information on this page - it is provided as background on how GPIO works for TobyJnr and explains why the audio socket cannot be used.  
+
+**GPIO** (General Purpose Input and Output) allows you to control if the pins of the 40 pin header are high or low (on or off).  Some ping have a specific purpose, such as being 5V, 3.3V or GND, whilst others can have multiple functions, such as UART, I2C and SPI, which are different communication technologies the allow the raspberry pi to communicate with other components or systems.  
 
 For TobyJnr the wiring was set by the TJBot project, and uses pins 12 and 26 for the LED data and Servo data lines.
 

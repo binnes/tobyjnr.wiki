@@ -30,3 +30,14 @@ The RGB LED requires 24 bits of information (8-bits for each of the individual c
 1 nanosecond = 1/1,000,000,000 seconds and there is a 150 nanosecond tolerance in timing.  
 
 A Raspberry Pi 3 model B usually runs a 1.2GHZ, so 1 clock pulse is 0.8 nanoseconds, so you can see why it can be difficult for an application running on a Pi to generate timing reliable to within 150 nanoseconds, when relying on the Linux scheduler to run your application along with the many other tasks needing CPU time, so the RGB LED is connected to one of the PWM channels which uses hardware to generate accurate timing.
+
+## Driving the Servo  
+Like the LED the servo is driven using timing between high a low signals on the data line.  The angle that the servo is at is dependant on the time the signal remains high.  Typically a servo runs with a 20 millisecond cycle (length of time signal is high + length of time signal is low), so every 20 milliseconds the line should become high after low, then the angle the servo motor is set to is controlled by the amount of the 20 milliseconds the data line remains hight, typical values are 0.5 milliseconds to 2.5 milliseconds.  
+
+If the timing is not maintained accurately enough then the servo becomes jittery, constant small movements around the desired angle, which is not desirable.  
+
+Often a servo is connected to a PWM hardware controlled data pin, so very accurate timing signals are used and the servo is very stable, with no jitter, but on TJBot and hence TobyJnr the servo is not connected to the seconds available PWM channel on the raspberry Pi.
+
+It is possible to drive the servo using software, but that is not ideal as scheduling delays of the application can result in servo jitter.  
+
+On TobyJnr I use an additional service on the Raspberry Pi, which you set up earlier.  Gpiod, which is a GPIO daemon.  The gpiod service provides an alternative hardware assisted mechanism for providing a reliable timing signal for the servo and is supported in Node-RED using a node, which you installed in the earlier setup step.

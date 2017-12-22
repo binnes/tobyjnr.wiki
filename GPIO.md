@@ -28,5 +28,5 @@ The RGB LED requires 24 bits of information (8-bits for each of the individual c
 `bit value of Zero(0) requires the data line to be high for 350 nanoseconds, then low for 900 nanoseconds`  
 `bit value of One(1) requires the data line to be high for 900 nanoseconds, then low for 350 nanoseconds`  
 1 nanosecond = 1/1,000,000,000 seconds and there is a 150 nanosecond tolerance in timing.  
-A Raspberry Pi 3 model B usually runs a 1.2GHZ, so 1 clock pulse is 0.8 nanoseconds, so you can see why it can be difficult for an application running on a Pi to generate timing reliable to within 150 nanoseconds.   
 
+A Raspberry Pi 3 model B usually runs a 1.2GHZ, so 1 clock pulse is 0.8 nanoseconds, so you can see why it can be difficult for an application running on a Pi to generate timing reliable to within 150 nanoseconds, when relying on the Linux scheduler to run your application along with the many other tasks needing CPU time, so the RGB LED is connected to one of the PWM channels which uses hardware to generate accurate timing.

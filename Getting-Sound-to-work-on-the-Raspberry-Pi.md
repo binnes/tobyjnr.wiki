@@ -39,4 +39,52 @@ Then select OK to close the settings dialog.  You should now have audio working.
 
 
 ### USB Audio Output  
-Configuring USB audio is a little more tricky than Bluetooth.  
+Configuring USB audio is a little more tricky than Bluetooth.
+
+You should connect the USB speaker and the USB microphone (or USB sound card) then power on your system.  Using hot-plug for the USB sound can be a little unreliable as the sound configuration needs to refer to a specific USB device, so plugging in USB devices in a different order can break the configuration.  
+
+You need to verify the USB sound devices, so in a terminal window connected to the Pi inside TobyJnr (either using VNC to connect to the desktop or using an ssh session) enter the command `aplay -l`.  This will produce output similar what is shown below:  
+`**** List of PLAYBACK Hardware Devices ****`  
+`card 0: Device_1 [USB2.0 Device], device 0: USB Audio [USB Audio]`  
+  `Subdevices: 1/1`  
+  `Subdevice #0: subdevice #0`  
+
+From this output I can see the audio USB device is on card 0, device 0.  Your output may differ if you have different USB hardware.  
+
+If I connect a different USB device, a USB sound card, the output is:  
+`**** List of PLAYBACK Hardware Devices ****`  
+`card 1: Audio [USB Audio], device 0: USB Audio [USB Audio]`  
+  `Subdevices: 1/1`  
+  `Subdevice #0: subdevice #0` 
+
+here you can see the USB audio device is on card 1, device 0. 
+
+Once you have identified the USB card and device numbers you can configure the sound card using the Raspberry Pi GUI via VNC.  Right click the speaker icon then select USB Device Settings.  Depending on what USB sound hardware you have there may be 1 or 2 entries in the settings dialog (1 speaker and 1 mic) or you may just have a single device (if using a USB sound card with connections for both speaker and mic).   Select each of the devices in turn then hit the 'Select Controls..' button and select all available controls.  Repeat if you have another USB audio device - you should have enabled controls for Playback and Capture.  Ensure that both the speaker and microphone are enabled and the volume is set to an appropriate level.  
+
+Unfortunately this is not the end of the configuration, as the default configuration assumes that the audio devices are able to automatically handle all audio types and the driver will make the necessary conversions, which is usually not the case, so you need to go and manually change the configuration that has been set to enable a plugin which will ensure that the correct audio format is sent to the hardware.  The plugin cannot be enabled using the GUI, you need to open a terminal (either within the GUI or via ssh) and edit the file ~/.asoundrc 
+
+`nano ~/.asoundrc `  
+
+and you will have a file content that looks similar to:
+`pcm.!default {`  
+        `type hw`  
+        `card 1`  
+`}`  
+  
+`ctl.!default {`  
+        `type hw`  
+        `card 1`  
+`}`  
+
+you need to change the pcm entry to:  
+`pcm.!default {`  
+        `type plug`  
+        `slave {`  
+                `pcm "hw:1,0"`  
+        `}`  
+`}`  
+
+where the hw:1,0 is the card number and device number from the aplay -l command you ran earlier (here card 1 and device 0).  The ctl entry will not need modifying.  
+
+**Note:** If you right click the speaker icon and make changes you may reset the .asoundrc file, so will need to make the plugin change again.  
+

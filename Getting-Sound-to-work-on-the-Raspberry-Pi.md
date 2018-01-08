@@ -35,7 +35,7 @@ Then in the Capture setting ensure the Microphone is enabled and the volume cont
 
 Then move to the Switches tab and ensure that Auto Gain Control is selected  
 [[images/audio_MicGain.png|Gain control]]  
-Then select OK to close the settings dialog.  You should now have audio working.  
+Then select OK to close the settings dialog.  You should now have audio working.  Test the sound configuration by following instruction [at the bottom of the page](Getting-Sound-to-work-on-the-Raspberry-Pi#testing-the-audio-settings)
 
 
 ### USB Audio Output  
@@ -65,7 +65,7 @@ Unfortunately this is not the end of the configuration, as the default configura
 
 `nano ~/.asoundrc `  
 
-and you will have a file content that looks similar to:
+and you will have a file content that looks similar to:  
 `pcm.!default {`  
         `type hw`  
         `card 1`  
@@ -84,7 +84,13 @@ you need to change the pcm entry to:
         `}`  
 `}`  
 
-where the hw:1,0 is the card number and device number from the aplay -l command you ran earlier (here card 1 and device 0).  The ctl entry will not need modifying.  
+where the **hw:1,0** (hw:<card number>:<device number>) is the card number and device number from the aplay -l command you ran earlier (here card 1 and device 0).  The ctl entry will not need modifying.  
 
 **Note:** If you right click the speaker icon and make changes you may reset the .asoundrc file, so will need to make the plugin change again.  
 
+### Testing the audio settings
+You can test you have working audio settings by running the commands below.  You should hear audio when running both commands:  
+`aplay /usr/share/sounds/alsa/Front_Center.wav  `
+`aplay /usr/lib/libreoffice/share/gallery/sounds/cow.wav`  
+
+The test audio files will be on your raspberry Pi if you have followed the standard setup of Raspbian.  If you do not hear audio output then go back and verify all the settings in the instructions above.

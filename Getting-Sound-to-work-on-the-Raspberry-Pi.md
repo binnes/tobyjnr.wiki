@@ -90,7 +90,7 @@ where the **hw:1,0** (hw:<card number>:<device number>) is the card number and d
 
 ### Testing the audio settings
 You can test you have working audio settings by running the commands below.  You should hear audio when running both commands:  
-`aplay /usr/share/sounds/alsa/Front_Center.wav  `
+`aplay /usr/share/sounds/alsa/Front_Center.wav`  
 `aplay /usr/lib/libreoffice/share/gallery/sounds/cow.wav`  
 
 The test audio files will be on your raspberry Pi if you have followed the standard setup of Raspbian.  If you do not hear audio output then go back and verify all the settings in the instructions above.

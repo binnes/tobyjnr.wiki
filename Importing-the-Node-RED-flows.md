@@ -4,7 +4,29 @@ The wiki sections following this section will cover each of the services in turn
 
 To add the flows to Node-RED you need to open a web browser and navigate to the Node-RED editor running on the Raspberry Pi inside your bot.  You can use a browser running on your laptop or workstation, so long as it can communicate with the Raspberry Pi over your local network.  The browser doesn't need to be running on the Raspberry Pi.  
 
-The editor runs on port 1880, so the URL will be http://<IP address or local network name for the pi>:1880.  In the [setup section](Raspberry-Pi-Initial-setup) I set my Raspberry Pi hostname as bi-tobyjnr, so the URL I can use is http://bi-tobyjnr.local:1880.  If local name resolution is not working for you then you can simply use the IP address for your Raspberry Pi, e.g. http://192.168.0.10:1880, replacing 192.168.0.10 with the IP address of your pi (you can get this by running `hostname -I` on the command line of the Raspberry Pi).
+The editor runs on port 1880, so the URL will be http://<IP address or local network name for the pi>:1880.  In the [setup section](Raspberry-Pi-Initial-setup) I set my Raspberry Pi hostname to bi-tobyjnr, so the URL I can use is http://bi-tobyjnr.local:1880.  If local name resolution is not working for you then you can simply use the IP address for your Raspberry Pi, e.g. http://192.168.0.10:1880, replacing 192.168.0.10 with the IP address of your pi (you can get this by running `hostname -I` on the command line of the Raspberry Pi).
 
 Once in the Node-RED editor, open the top menu then select import -> clipboard this will open a dialog box where you can import the flow.  Node-RED flows are JSON document, so you can choose to clone or download this git repository then open the flow file in a text editor to then copy it to your system clipboard (ensure it is not a word processor which may replace certain characters with smart-characters to _improve_ appearance, as this will invalidate the JSON document).  Alternatively you can simply open up the file in the browser and copy from the browser to your system clipboard.  When the file content has been pasted into the dialog box press the import button.  This will create a new tab in your Node-RED editor called **Test TobyJnr**.  Repeat the process with the 
-TobyJnr.flow file
+TobyJnr.flow file, which will create an editor tab called TonyJnr.  
+
+To test the setup switch into the Test TobyJnr tab and press the button on the right of each of the inject nodes in turn and verify that the expected action happens:
+* inject - will play a sound to the speaker
+* record - will start recording (speak or make a noise)
+* stop - will stop the recording and then play the recorded content to the speaker
+
+* red - will turn the RGB LED to red
+* green - will turn the RGB LED to green
+* blue - will turn the RGB LED to blue
+* black - will turn the RGB LED to black
+* white - will turn the RGB LED to white
+
+* back - will rotate the arm to point behind the bot
+* up - will rotate the arm to point up
+* forward - will rotate the arm to point in front of the bot
+
+* Hello - will scroll the word Hello across the SenseHAT display
+* *.*,red - will turn the SenseHAT display red
+* *.*,blue - will turn the SenseHAT display blue
+
+* Take pic - will take a picture (the debug tab will show where the pic is stored - you can use the file explorer on the pi to launch an image viewer to show the captured image)
+

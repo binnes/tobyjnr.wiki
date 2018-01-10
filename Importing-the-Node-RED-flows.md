@@ -25,8 +25,8 @@ To test the setup switch into the Test TobyJnr tab and press the button on the r
 * forward - will rotate the arm to point in front of the bot
 
 * Hello - will scroll the word Hello across the SenseHAT display
-* *.*,red - will turn the SenseHAT display red
-* *.*,blue - will turn the SenseHAT display blue
+* \*.*,red - will turn the SenseHAT display red
+* \*.*,blue - will turn the SenseHAT display blue
 
 * Take pic - will take a picture (the debug tab will show where the pic is stored - you can use the file explorer on the pi to launch an image viewer to show the captured image)
 

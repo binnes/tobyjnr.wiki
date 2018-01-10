@@ -1,1 +1,5 @@
-This git repo contains 2 flows for Node-RED.
+This git repo contains 2 flows for Node-RED.  One called Test.flow, which allows you to test the setup of all the hardware components to verify that they can be driven from Node-RED (Speaker, Microphone, RGB LED, Servo to wave arm, SenseHAT and the camera).  The other flow is an example which pulls all the hardware components together with a number of IBM Cloud cognitive services (visual recognition, speech to text, text to speech, weather service, tone analysis and conversation) in addition to other Node-RED features, such as the dashboard, to build a working bot.  
+
+The wiki sections following this section will cover each of the services in turn, so you will understand the services and be able to extend the example flow or create your own applications using the services.  
+
+To add the flows to Node-RED you need to open a web browser and navigate to the Node-RED editor running on the Raspberry Pi inside your bot.  The editor runs on port 1880, so the URL will be http://<IP address or local network name for the pi>:1880.  In the [setup section](Raspberry-Pi-Initial-setup)

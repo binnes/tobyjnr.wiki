@@ -14,8 +14,7 @@ Now we can install the required nodes.  Enter the following commands to install 
 
 `cd ~/.node-red`  
 `npm install node-red-contrib-speakerpi node-red-contrib-micropi node-red-node-pi-neopixel`  
-`npm install node-red-node-watson node-red-dashboard node-red-contrib-camerapi`  
-`npm install node-red-node-base64 node-red-node-weather-underground`  
+`npm install node-red-node-watson node-red-dashboard node-red-contrib-camerapi`   
 `npm install node-red-node-pi-gpiod`  
 
 The last change needed is to ensure a service is started to allow the GPIO node to work.  Edit file */etc/rc.local* and then add the line */usr/bin/pigpiod -l* to the end of the file, but before the last line, *exit 0* :  

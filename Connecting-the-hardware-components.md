@@ -1,8 +1,16 @@
-The Servo, LED and SenseHAT need to be connected to the Raspberry Pi using jumper cables.  Use the following guide to ensure you have the correct connections.  
+Before connecting any hardware to the Pi you need to shutdown the Pi and disconnect the power:
+
+    sudo shutdown -h now
+
+Wait a couple of minutes for the pi to shutdown then disconnect the power cable.
+
+The Servo, LED and SenseHAT need to be connected to the Raspberry Pi using jumper cables.  If you don't have a SenseHAT you can choose to connect a DHT11 or DHT22  sensor to provide temperature and humidity data.
+
+Use the following guide to ensure you have the correct connections.  
 
 [![TobyJnr](https://img.youtube.com/vi/RaCCCwXIg2o/0.jpg)](https://www.youtube.com/watch?v=RaCCCwXIg2o)
 
-The diagram beloiw shows all the connections that need to be made:  
+The diagram below shows all the connections that need to be made:  
 [[images/wiring.png|TobyJnr]]  
 
 ### Servo

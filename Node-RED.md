@@ -22,6 +22,22 @@ The last change needed is to ensure a service is started to allow the GPIO node 
 then add line:  
 	*/usr/bin/pigpiod -l*  
 
+## DHT Sensor
+
+If you are using a DHT11 or DHT22 sensor instead of a SenseHAT then you need to run the following commands to install the required software to drive the DHT sensor:
+
+	cd  
+	wget http://www.airspayce.com/mikem/bcm2835/bcm2835-1.55.tar.gz
+	tar zxvf bcm2835-1.55.tar.gz
+	cd bcm2835-1.55
+	./configure
+	make
+	sudo make check
+	sudo make install
+	sudo npm install --unsafe-perm -g node-dht-sensor
+	sudo npm install --unsafe-perm -g node-red-contrib-dht-sensor
+
+
 To make all the changes live reboot the pi:  
 `sudo reboot -n`  
 

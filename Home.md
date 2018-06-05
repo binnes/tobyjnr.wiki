@@ -1,7 +1,9 @@
 # Welcome to the TobyJnr wiki!
 
 [[images/TobyJnr.png|TobyJnr]]  
-TobyJnr is an evolution of TJBot.  It is driven entirely by Node-RED running on the Raspberry Pi inside TobyJnr and also has an optional SenseHAT.  The SenseHAT allows TobyJnr to be controlled via the joystick on the SenseHAT.  It also provides environment and motion sensors and an 8x8 LED panel for feedback to the user.
+TobyJnr is an evolution of TJBot.  It is driven entirely by Node-RED running on the Raspberry Pi inside TobyJnr and also has an optional SenseHAT.  The SenseHAT allows TobyJnr to be controlled via the joystick on the SenseHAT and also provides environment and motion sensors and an 8x8 LED panel for feedback to the user.  
+
+Instead of adding a SenseHAT you can add a DHT22 or DHT11 temperature and humidity sensor to provide temperature data.
 
 There will be a series of videos to take you through all the steps [here](https://developer.ibm.com/tv/hands-on-iot/), the introduction video is linked below:  
 [![TobyJnr](https://img.youtube.com/vi/zVdEkXbniFk/0.jpg)](https://www.youtube.com/watch?v=zVdEkXbniFk)  

@@ -5,26 +5,40 @@ The Servo, LED and SenseHAT need to be connected to the Raspberry Pi using jumpe
 The diagram beloiw shows all the connections that need to be made:  
 [[images/wiring.png|TobyJnr]]  
 
-**Servo:**  
+### Servo
+
 GND - pin 14  
 +'ve - pin 2  
 Data - pin 26  
 
-**LED:**  
+### LED
+
 GND - pin 6  
 +'ve - pin 1  
 DataIn - pin 12  
 
-**SenseHAT:**  
+### SenseHAT
+
 Connect the following pins to the corresponding pin on the pi (pin 3 <-> pin 3):  
 3, 4, 5, 16, 17, 18, 19, 20, 21, 22, 23, 24, 27, 28  
 
+### DHT Sensor
 
-## Servo 
+[[images/dht.jpg|DHT Sensor]]
+
+If using a DHT11 or DHT22 sensor, please ensure you have the sensor facing up with the pins at the bottom (so you can see the grid pattern), then pin out is (from left to right):  
+- +'ve -> Raspberry pi pin 17 (3.3V)
+- Data -> Raspberry pi pin 15 (GPIO 22)
+- no connection
+- Ground (-'ve) -> Raspberry pi pin 9 (GND)
+
+## Servo
+
 _Typically need 3 connecting cables with M/F ends, verify that your servo has a female connector._  
 Servos can come with a range of wire colours, but as a rule of thumb the darkest colour (black or brown) is the ground.  The centre cable (red) is +'ve and the lightest colour (yellow, white or orange) is the data cable.  You should check the data sheet for your servo to ensure you correctly identify the wires.  The servo I use has brown as the Ground, red as the positive and orange for data.
 
-## LED  
+## LED
+
 _If using the Neopixel diffused LED then you will need 3 connecting cables F/F ends._  
 The Neopixel RGB LED has 4 connectors.  if you should notice that there is a flat side to the edge of the LED, it should be opposite side of the pixel as the shortest cable.  If you lay the LED on a surface with the flat side down, then top to bottom the connectors are:  
 - Data In (shortest pin)  
@@ -33,6 +47,7 @@ The Neopixel RGB LED has 4 connectors.  if you should notice that there is a fla
 - Data Out (closest to flat side of LED.  This pin is not used in TobyJnr)  
 
 ## SenseHAT
+
 _You will need 14 connector cables with M/F ends. (if need to extend then use M/F cables to create longer connecting  cables)_  
 The SenseHAT usually sits directly on top of the Raspberry Pi, so when making the connections the pin on the SenseHAT needs to go to the corresponding pin on the Raspberry Pi (as if the SenseHAT was directly connected to the Raspberry Pi 40 pin connector).  
 

@@ -22,6 +22,7 @@ The list of hardware needed to build TobyJnr is:
 * NeoPixel Diffused 8mm RGB LED (or other WS2812 based RGB LED with integrated controller - These usually have 4 connectors +, -, DataIn, DataOut).
 * Tower Pro SG90/SG92 Mini Servo (to move the arm)
 * Raspberry Pi SenseHAT (optional)
+* DHT11 or DHT22 (optional) to provide environment data if no SenseHAT connected.  The DHT22 is more accurate (+/- 0.5C) than the DHT11 (+/- 2C)
 * Raspberry Pi Camera
 * USB Mini Microphone dongle
 * Bluetooth speaker or USB sound card and speaker (I have tested with a betron BPS-60 and an EasyAcc Mini portable Bluetooth 4.0 speaker, but others should also work).  Instead of a Bluetooth speaker you can a USB speaker or sound card, so long as it doesn't require the audio signal from the 3.5mm socket - there is a [wiki page](Getting-Sound-to-work-on-the-Raspberry-Pi) looking at Sound options for the Raspberry Pi and TobyJnr in more detail.

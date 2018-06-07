@@ -65,3 +65,5 @@ If the host is : **twcservice.eu-gb.mybluemix.net** then the URL for the node co
 You also need to tick to enter basic authentication information then provide the user and password informatioin from the Service Credentials section for the Weather Service.
 
 The node preceding the weather service http request node, labelled Barcelona in the screenshot, configures the location where current weather data is retrieved for you can update the latitude and longitude data as required.
+
+Once all the changes have been made you need to deploy the flow to make the changes live.

@@ -4,7 +4,7 @@ The wiki sections following this section will cover each of the services in turn
 
 To add the flows to Node-RED you need to open a web browser and navigate to the Node-RED editor running on the Raspberry Pi inside your bot.  You can use a browser running on your laptop or workstation, so long as it can communicate with the Raspberry Pi over your local network.  The browser doesn't need to be running on the Raspberry Pi.  
 
-The editor runs on port 1880, so the URL will be http://<IP address or local network name for the pi>:1880.  In the [setup section](Raspberry-Pi-Initial-setup) I set my Raspberry Pi hostname to bi-tobyjnr, so the URL I can use is http://bi-tobyjnr.local:1880.  If local name resolution is not working for you then you can simply use the IP address for your Raspberry Pi, e.g. http://192.168.0.10:1880, replacing 192.168.0.10 with the IP address of your pi (you can get this by running `hostname -I` on the command line of the Raspberry Pi).
+The editor runs on port 1880, so the URL will be http://<IP> address or local network name for the pi:1880.  In the [setup section](Raspberry-Pi-Initial-setup) I set my Raspberry Pi hostname to bi-tobyjnr, so the URL I can use is http://bi-tobyjnr.local:1880.  If local name resolution is not working for you then you can simply use the IP address for your Raspberry Pi, e.g. http://192.168.0.10:1880, replacing 192.168.0.10 with the IP address of your pi (you can get this by running `hostname -I` on the command line of the Raspberry Pi).
 
 Once in the Node-RED editor,  
 [[images/NR-importFlowMenu.png|import menu]]  
@@ -14,13 +14,14 @@ This will create a new tab in your Node-RED editor called **Test TobyJnr**.  Rep
 TobyJnr.flow file, which will create an editor tab called TonyJnr.  
 
 To test the setup switch into the Test TobyJnr tab and press the button on the right of each of the inject nodes in turn and verify that the expected action happens:
-[[images/NR-testFlow.png|Test flow]]  
+[[images/NR-testFlow.png|Test flow]]
+
 * inject - will play a sound to the speaker
 * record - will start recording (speak or make a noise)
 * stop - will stop the recording and then play the recorded content to the speaker
 
-* red - will turn the RGB LED to red
-* green - will turn the RGB LED to green
+* red - will turn the RGB LED to red*
+* green - will turn the RGB LED to green*
 * blue - will turn the RGB LED to blue
 * black - will turn the RGB LED to black
 * white - will turn the RGB LED to white
@@ -34,3 +35,9 @@ To test the setup switch into the Test TobyJnr tab and press the button on the r
 * \*.*,blue - will turn the SenseHAT display blue
 
 * Take pic - will take a picture (the debug tab will show where the pic is stored - you can use the file explorer on the pi to launch an image viewer to show the captured image)
+
+\* If the Green and Red colours are mixed up, where green is displayed instead of red and red is displayed instead of green then you need to open up the neopixel node configuration and change the ordering GRB/RGB option.
+
+Once you have verified all the hardware is working then you can load the demo flow from the git repo.  The file is in the flows directory and is called TobyJnr.flow.
+
+Select the content of the file then using the Node-RED menu select to import from the clipboard then paste in the flow.  This will create a new tab containing the sample flow.  You need to update the configuration of some of the nodes and link them to IBM Cloud services to get the sample application working.

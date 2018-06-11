@@ -40,7 +40,7 @@ The translation service need the username and password from the Service Credenti
 
 [[images/conversation.png|Conversation]]
 
-The Digital assistant node needs some additional configuration, as the service on the IBM Cloud needs to be configured with the conversation details.  The conversation configuration is available in the git repo in the conversation folder.  You need to download this file to your local system.  To load the conversation, select the Digital Assistant instance from the dashboard then select **launch tool** from the service page.  This launches the Digital Assistant console.  Select the Workspaces section then select to import a workspace and import the downloaded TobyJnr_conversation_workspace.json file. 
+The Digital assistant node needs some additional configuration, as the service on the IBM Cloud needs to be configured with the conversation details.  The conversation configuration is available in the git repo in the conversation folder.  You need to download this file to your local system.  To load the conversation, select the Digital Assistant instance from the dashboard then select **launch tool** from the service page.  This launches the Digital Assistant console.  Select the Workspaces section then select to import a workspace and import the downloaded TobyJnr_conversation_workspace.json file.
 
 [[images/da.png|Digital Assistant]]
 
@@ -54,7 +54,7 @@ Then copy the workspace id into the node configuration:
 
 You also need to enter the user and password details from the Service Credentials page of the Digital Assistant service.
 
-## Weather 
+## Weather
 
 [[images/weather.png|Weather Data]]
 
@@ -64,7 +64,7 @@ The weather service needs to have the URL modified in the http request nodes.  T
 
 If the host is : **twcservice.eu-gb.mybluemix.net** then the URL for the node configuration becomes : https://**twcservice.eu-gb.mybluemix.net**/api/weather/v1/geocode/{{{lat}}}/{{{lon}}}/observations.json?language={{{lang}}}&units={{{units}}}
 
-You also need to tick to enter basic authentication information then provide the user and password informatioin from the Service Credentials section for the Weather Service.
+You also need to tick to enter basic authentication information then provide the user and password information from the Service Credentials section for the Weather Service.
 
 The node preceding the weather service http request node, labelled Barcelona in the screenshot, configures the location where current weather data is retrieved for you can update the latitude and longitude data as required.
 

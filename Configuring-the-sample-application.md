@@ -60,6 +60,8 @@ You also need to enter the user and password details from the Service Credential
 
 The weather service needs to have the URL modified in the http request nodes.  The Service Credentials details shows the host for the service you have provisioned - this changes from region to region.  You then need to add the following to create the URL which needs to be enter in the node configuration:
 
+**/api/weather/v1/geocode/{{{lat}}}/{{{lon}}}/observations.json?language={{{lang}}}&units={{{units}}}**
+
 If the host is : **twcservice.eu-gb.mybluemix.net** then the URL for the node configuration becomes : https://**twcservice.eu-gb.mybluemix.net**/api/weather/v1/geocode/{{{lat}}}/{{{lon}}}/observations.json?language={{{lang}}}&units={{{units}}}
 
 You also need to tick to enter basic authentication information then provide the user and password informatioin from the Service Credentials section for the Weather Service.

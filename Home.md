@@ -55,7 +55,7 @@ Raspbian contains most of the software needed to run TobyJnr, but there are a fe
 Run the following commands in a terminal window, logged onto the Raspberry Pi as standard user pi:
 * **sudo apt-get update** 
 * ** sudo apt-get upgrade -y **
-* **sudo apt-get install -y libasound2-dev netatalk**
+* **sudo apt-get install -y libasound2-dev netatalk smbclient**
 * **update-nodejs-and-nodered**  
 answer y to confirm the instruction to update Node.js and Node-RED
 * **sudo systemctl enable nodered.service**
@@ -66,7 +66,7 @@ select to continue (y), but don`'t need a full install (N) and don't let it conf
 * **cd ~/.node-red**
 * **npm install node-red-contrib-speakerpi node-red-contrib-micropi node-red-node-pi-neopixel**
 * **npm install node-red-node-watson node-red-dashboard node-red-contrib-camerapi**
-* **npm install node-red-node-base64 node-red-node-weather-underground**
+* **npm install node-red-node-base64**
 * **sudo nano /etc/rc.local**  
 add the following to the end of /etc/rc.local, but before the exit 0 line :  
 **/usr/bin/pigpiod -l**  

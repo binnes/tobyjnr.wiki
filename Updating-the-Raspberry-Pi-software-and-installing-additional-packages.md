@@ -6,6 +6,7 @@ To update the installed software you need command line access to the Raspberry P
  
 `sudo apt-get update`  
 `sudo apt-get upgrade -y`  
+`sudo apt-get install -y netatalk smbclient`  
 `update-nodejs-and-nodered`  
 `sudo systemctl enable nodered.service`    
 `sudo reboot`  
@@ -19,6 +20,8 @@ On many Linux systems there is a package manager that looks after software, incl
 The `apt-get updrade` command compares all the installed packages with the local cache of available packages and will download and update all packages, where a newer version exists.  The `-y` flag tells the command to proceed with the update automatically, otherwise the command will output a list of changes and ask you to confirm you want to make the changes
 
 Sometimes the version of software available in the package manager catalog may not be the latest version available, so you may want to remove the packed managed by the package manager and install the latest versions.  Note, that when you install packages manually that package manager will no longer be managing the package and updating it, you will need to do this.  
+
+The `apt-get install` command is installing 2 packages that make the Raspberry Pi work better with laptop OS.  Netatalk will make the Raspberry Pi appear as a network device in the Finder application on a Mac (can be useful if you forget the hostname) and the smbclient will help with Windows networking.
 
 The version of Node.js runtime managed by the Raspbian package is quite old and TobyJnr needs a newer version, so the script `update-nodejs-and-nodered` will remove the standard package version of Node.js and download and install the latest version.  It will also ensure the latest available version of Node-RED is installed on your raspberry Pi.  You can run this command at any time to ensure you have the very latest version of Node-RED.  
 

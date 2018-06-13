@@ -25,7 +25,8 @@ I find that a direct Ethernet cable connection between my laptop and the Raspber
 
 If you are not able to connect via an Ethernet cable it is possible to get your Raspberry Pi to automatically connect to a WiFi network, so long as the WiFi network doesn't require you to launch a browser to be able to authenticate to the network.  To enable your Raspberry Pi to automatically connect to a WiFi network you need to create an additional file in the root of the boot partition of the SD card (same place as the ssh file).  The file needs to be called *wpa_supplicant.conf* and should contain the following:  
 `ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev`  
-`update_config=1`  
+`update_config=1`
+`country=GB`  
   
 `network={`  
     `ssid="YOUR_SSID"`  

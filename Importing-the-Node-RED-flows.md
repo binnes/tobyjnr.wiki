@@ -30,6 +30,8 @@ To test the setup switch into the Test TobyJnr tab and press the button on the r
 * up - will rotate the arm to point up
 * forward - will rotate the arm to point in front of the bot
 
+If the Servo is showing as not able to connect then you may need to change the address in the node configuration.  Raspbian recently changed to prioritise IPv6 over IP v4 so ::1 needs to be used instead of localhost.  To open up the configuration double click the servo node then update the host name to ::1. Close the configuration dialog and hit the deploy button to make the change live.  You should now see the servo node showing a connected status.
+
 * Hello - will scroll the word Hello across the SenseHAT display
 * \*.*,red - will turn the SenseHAT display red
 * \*.*,blue - will turn the SenseHAT display blue
